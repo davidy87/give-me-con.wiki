@@ -4,6 +4,4 @@
 
 * Spring REST Docs
 
----
-
 ### [API 문서 확인하기](https://davidy87.github.io/givemecon/api)
