@@ -1,6 +1,6 @@
 ## 기브미콘 API 문서
 
-### API 문서화 도구
+### 사용 중인 API 문서화 도구
 
 * Spring REST Docs
 
