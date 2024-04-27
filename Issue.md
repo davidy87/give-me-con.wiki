@@ -1,4 +1,4 @@
-## 프로젝트 도중 발생한 Issue
+# 📁 프로젝트 도중 발생한 Issue
 
 #### Servlet Filter에서 발생한 예외를 처리하는 방법 -> [click](https://davidy87.tistory.com/19)
 
