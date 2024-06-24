@@ -4,5 +4,4 @@
 * MySQL
 
 ### ERD 설계
-
-[기브미콘 ERD 확인하기](https://www.erdcloud.com/d/sH3M9BHp2TXvXo5yG)
+[기브미콘 ERD 확인하기](https://www.erdcloud.com/p/sH3M9BHp2TXvXo5yG)
