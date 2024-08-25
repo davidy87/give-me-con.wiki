@@ -1,5 +1,7 @@
 ## 📁 프로젝트 이슈 해결 및 개선 과정
 
+#### Spring Boot에서 Embedded Redis 적용하기 -> [click](https://davidy87.tistory.com/44)
+
 #### 임베디드 타입으로 엔티티 개선하기 -> [click](https://davidy87.tistory.com/43)
 
 #### Spring에서 Redis 적용하기 -> [click](https://davidy87.tistory.com/33)
